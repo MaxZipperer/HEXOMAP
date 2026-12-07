@@ -18,4 +18,4 @@ dependencies:
   - docopt>=0.6.2
   - pip
   - pip:
-      - pycuda>=2024.1
+      - pycuda>=2026.1
