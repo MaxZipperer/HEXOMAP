@@ -468,7 +468,7 @@ def GetSymRotMat(symtype='Cubic'):
 
         return m
     
-    elif symtype in [str(spg) for spg in range(16,74+1)]:
+    elif symtype == 'Orthorhombic' or symtype in [str(spg) for spg in range(16,74+1)]:
         m = np.zeros((4,3,3)) # This is orthorhombic
 
         m[0][0,0] = 1

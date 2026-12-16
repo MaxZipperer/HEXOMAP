@@ -254,6 +254,10 @@ class CrystalStr:
                 alpha, beta, gamma = d['alpha'], d['beta'], d['gamma']
                 a, b, c = d['PrimA'], d['PrimB'], d['PrimC']
                 self.PrimA, self.PrimB, self.PrimC = getLatticeVectors(a, b, c, alpha, beta, gamma, degrees=True)
+            elif d['symtype'] == 'Orthorhombic':
+                self.PrimA = d['PrimA'] * np.array([1, 0, 0])
+                self.PrimB = d['PrimB'] * np.array([0, 1, 0])
+                self.PrimC = d['PrimC'] * np.array([0, 0, 1])
             elif d['symtype'] == 'Tetragonal':
                 self.PrimA = d['PrimA'] * np.array([1, 0, 0])
                 self.PrimB = d['PrimB'] * np.array([0, 1, 0])
